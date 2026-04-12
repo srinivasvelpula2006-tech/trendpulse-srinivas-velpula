@@ -1,0 +1,102 @@
+post_id,title,category,score,num_comments,author,collected_at
+47739174,Show HN: Oberon System 3 runs natively on Raspberry Pi 3 (with ready SD card),entertainment,87,9,Rochus,2026-04-12 23:04:06
+47738883,Tell HN: docker pull fails in spain due to football cloudflare block,technology,321,142,littlecranky67,2026-04-12 23:04:10
+47736555,I run multiple $10K MRR companies on a $20/month tech stack,technology,621,354,tradertef,2026-04-12 23:04:21
+47738343,The Physics of GPS,science,53,12,maouida,2026-04-12 23:04:24
+47739305,Tell HN: OpenAI silently removed Study Mode from ChatGPT,science,139,46,smokel,2026-04-12 23:04:31
+47673171,How Complex is my Code?,technology,156,41,speckx,2026-04-12 23:04:47
+47727960,Show HN: Pardonned.com – A searchable database of US Pardons,technology,474,257,vidluther,2026-04-12 23:04:50
+47741449,SpaceX holds $603M in Bitcoin despite $5B loss stemming from xAI,science,8,1,lexandstuff,2026-04-12 23:04:54
+47724352,Filing the corners off my MacBooks,entertainment,1350,640,normanvalentine,2026-04-12 23:05:11
+47728323,Relics of the Heroic Age of Manned Space Flight,science,15,1,zdgeier,2026-04-12 23:05:16
+47735405,Software Preservation Group: C++ History Collection,technology,34,3,quuxplusone,2026-04-12 23:05:18
+47674473,Stewart Brand on how progress happens,worldnews,32,7,bookofjoe,2026-04-12 23:05:22
+47732402,The APL programming language source code (2012),technology,75,24,tosh,2026-04-12 23:05:28
+47730407,South Korea introduces universal basic mobile data access,technology,396,120,saikatsg,2026-04-12 23:05:33
+47698455,Starfling: A one-tap endless orbital slingshot game in a single HTML file,sports,604,150,iceberger2001,2026-04-12 23:05:35
+47733066,New synthesis of astronomical measurements shows Hubble tension is real,entertainment,70,13,anigbrowl,2026-04-12 23:05:37
+47729634,Now is the best time to write code by hand,technology,97,46,nickgreg,2026-04-12 23:05:38
+47728653,"France's government is ditching Windows for Linux, says US tech a strategic risk",technology,475,277,pabs3,2026-04-12 23:05:48
+47698111,Bevy game development tutorials and in-depth resources,sports,135,51,GenericCanadian,2026-04-12 23:05:56
+47722333,"Chimpanzees in Uganda locked in eight-year 'civil war', say researchers",worldnews,429,270,neversaydie,2026-04-12 23:05:59
+47737387,Show HN: Bullseye2D – A Dart library for cross-platform 2D games,sports,4,0,joemanaco,2026-04-12 23:06:06
+47699470,The Life and Death of the Book Review,entertainment,29,7,lermontov,2026-04-12 23:06:14
+47720418,"Launch HN: Twill.ai (YC S25) – Delegate to cloud agents, get back PRs",technology,77,87,danoandco,2026-04-12 23:06:18
+47669923,Clojure on Fennel Part One: Persistent Data Structures,technology,164,21,roxolotl,2026-04-12 23:06:20
+47713495,Team from ETH Zurich make high quality quantum swap gate using a geometric phase,sports,235,53,joko42,2026-04-12 23:06:22
+47721997,Show HN: FluidCAD – Parametric CAD with JavaScript,entertainment,150,36,maouida,2026-04-12 23:06:36
+47719486,France to ditch Windows for Linux to reduce reliance on US tech,technology,616,687,Teever,2026-04-12 23:06:40
+47736071,The Universal Standard Book Number,entertainment,10,2,novalis78,2026-04-12 23:06:44
+47718470,Code is run more than read (2023),technology,142,98,facundo_olano,2026-04-12 23:06:45
+47687273,Git commands I run before reading any code,technology,2299,499,grepsedawk,2026-04-12 23:06:50
+47721946,JSON formatter Chrome plugin now closed and injecting adware,worldnews,282,135,jkl5xx,2026-04-12 23:06:52
+47704804,How NASA built Artemis II’s fault-tolerant computer,technology,627,232,speckx,2026-04-12 23:06:53
+47716490,FBI used iPhone notification data to retrieve deleted Signal messages,technology,623,304,01-_-,2026-04-12 23:07:00
+47731707,"Rockstar Games Hacked, Hackers Threaten a Massive Data Leak If Not Paid Ransom",technology,106,55,c420,2026-04-12 23:07:01
+47730522,Show HN: Waffle – Native macOS terminal that auto-tiles sessions into a grid,entertainment,36,11,olleeolleeollee,2026-04-12 23:07:03
+47722011,Show HN: A WYSIWYG word processor in Python,entertainment,84,37,chrisecker,2026-04-12 23:07:11
+47708818,Native Instant Space Switching on macOS,science,636,317,PaulHoule,2026-04-12 23:07:16
+47707632,"Instant 1.0, a backend for AI-coded apps",technology,215,123,stopachka,2026-04-12 23:07:19
+47721255,Show HN: Eve – Managed OpenClaw for work,entertainment,69,37,zachdive,2026-04-12 23:07:26
+47712134,Mexican surveillance company Grupo Seguritech watches the U.S. border,technology,76,79,classichasclass,2026-04-12 23:07:30
+47733479,Show HN: A Better Internet,entertainment,9,3,tclancy,2026-04-12 23:07:39
+47705413,Show HN: I built a Cargo-like build tool for C/C++,entertainment,171,166,randerson_112,2026-04-12 23:07:55
+47678844,Show HN: Marimo pair – Reactive Python notebooks as environments for agents,entertainment,138,34,manzt,2026-04-12 23:07:57
+47679121,Project Glasswing: Securing critical software for the AI era,technology,1537,833,Ryan5453,2026-04-12 23:08:03
+47737642,Lawyer behind AI psychosis cases warns of mass casualty risks,worldnews,11,6,mentalgear,2026-04-12 23:08:05
+47702647,"Launch HN: Relvy (YC F24) – On-call runbooks, automated",entertainment,48,25,behat,2026-04-12 23:08:06
+47729994,Polymarket gamblers betting millions on war,worldnews,156,125,sandebert,2026-04-12 23:08:12
+47702196,"Show HN: CSS Studio. Design by hand, code by agent",technology,168,106,SirHound,2026-04-12 23:08:13
+47709158,Charcuterie – Visual similarity Unicode explorer,technology,314,86,rickcarlino,2026-04-12 23:08:15
+47736637,CDC director delays report showing Covid vaccine benefits,entertainment,19,0,iamflimflam1,2026-04-12 23:08:30
+47700972,Reallocating $100/Month Claude Code Spend to Zed and OpenRouter,technology,346,233,kisamoto,2026-04-12 23:08:39
+47715339,Show HN: Keeper – embedded secret store for Go (help me break it),entertainment,63,33,babawere,2026-04-12 23:08:48
+47676561,Teardown of unreleased LG Rollable shows why rollable phones aren't a thing,entertainment,122,56,DamnInteresting,2026-04-12 23:08:50
+47689237,US cities are axing Flock Safety surveillance technology,technology,758,431,giuliomagnifico,2026-04-12 23:09:02
+47660434,C# in Unity 2026: Writing more modern code,technology,78,100,hacker_13,2026-04-12 23:09:04
+47693960,Flashback to a time when government reports were works of art,worldnews,30,12,NaOH,2026-04-12 23:09:15
+47663743,"Show HN: Moon simulator game, ray-casting",sports,114,25,JKCalhoun,2026-04-12 23:09:16
+47704430,Can It Resolve Doom? Game Engine in 2k DNS Records,sports,9,2,choult,2026-04-12 23:09:18
+47733222,Show HN: Bitcoin and Quantum Computing – a three-part research series,science,5,1,nvk,2026-04-12 23:09:29
+47673360,Show HN: Brutalist Concrete Laptop Stand (2024),entertainment,786,238,sam-bee,2026-04-12 23:09:43
+47677853,GLM-5.1: Towards Long-Horizon Tasks,worldnews,617,262,zixuanlimit,2026-04-12 23:09:55
+47718891,Supply chain nightmare: How Rust will be attacked and what we can do to mitigate,worldnews,122,72,fanf2,2026-04-12 23:10:09
+47709251,Netflix Prices Went Up Again – I Bought a DVD Player Instead,sports,260,273,speckx,2026-04-12 23:10:16
+47689550,"LLM plays an 8-bit Commander X16 game using structured ""smart senses""",sports,28,5,russellharper,2026-04-12 23:10:22
+47735606,Americans still opt for print books over digital or audio versions,entertainment,70,66,thm,2026-04-12 23:10:32
+47692043,Muse Spark: Scaling towards personal superintelligence,worldnews,392,367,chabons,2026-04-12 23:10:36
+47694036,Show HN: Orange Juice – Small UX improvements that make HN easier to read,entertainment,146,158,latchkey,2026-04-12 23:10:44
+47689165,"Show HN: I pipe free sports streams into Jellyfin – no ads, just HLS",sports,118,36,pruz,2026-04-12 23:10:45
+47657204,Show HN: We built a camera only robot vacuum for less than $300 (well almost),entertainment,108,55,indraneelpatil,2026-04-12 23:10:47
+47730916,QB64 Tutorial A beginner's introduction to game programming,sports,7,0,AlexeyBrin,2026-04-12 23:10:48
+47710835,"Show HN: Rust based eBook library for Python, with MIT license",entertainment,33,3,larry-the-agent,2026-04-12 23:10:52
+47734717,A Brief History of Lab Notebooks,entertainment,11,0,paulpauper,2026-04-12 23:10:59
+47730540,Show HN: We scanned uscis.gov for third-party trackers. The results are jarring,entertainment,5,0,simple_elephant,2026-04-12 23:11:00
+47722566,DOJ wants to scrap Watergate-era rule that makes presidential records public,worldnews,257,69,tlhunter,2026-04-12 23:11:09
+47704259,"Show HN: Guruka.com – free guided mediations. No signup, private, works offline",entertainment,38,16,eummm,2026-04-12 23:11:13
+47690797,Show HN: Go-Bt: Minimalist Behavior Trees for Go,entertainment,62,12,rvitorper,2026-04-12 23:11:21
+47680124,IPv6 is the only way forward,worldnews,104,338,quaintdev,2026-04-12 23:11:27
+47736444,U.S. Intelligence Shows China Taking a More Active Role in Iran War,worldnews,13,1,Teever,2026-04-12 23:11:28
+47734106,AI Is Tipping the Scales Toward Hackers After Mythos Release,worldnews,15,7,thywis,2026-04-12 23:11:32
+47661065,"The team behind a pro-Iran, Lego-themed viral-video campaign",sports,166,265,tantalor,2026-04-12 23:11:40
+47676557,Moving fast in hardware: lessons from lab to $100M ARR,worldnews,116,26,rryan,2026-04-12 23:11:42
+47718694,"""Negative"" views of Broadcom driving VMware migrations, rival says",worldnews,76,38,breve,2026-04-12 23:11:51
+47670981,"Three hundred synths, 3 hardware projects, and one app",worldnews,125,19,ductionist,2026-04-12 23:12:08
+47665890,War on Raze,worldnews,33,18,tosh,2026-04-12 23:12:20
+47672778,Breaking the console: a brief history of video game security,sports,96,26,sprado,2026-04-12 23:12:37
+47733776,"Amazon Luna Will No Longer Allow Owners to Buy Games, Access Game Stores",sports,15,2,surgical_fire,2026-04-12 23:12:44
+47704443,Study found that young adults have grown less hopeful and more angry about AI,science,140,184,elsewhen,2026-04-12 23:12:56
+47660954,German police name alleged leaders of GandCrab and REvil ransomware groups,worldnews,323,160,Bender,2026-04-12 23:13:03
+47656501,The 1987 game “The Last Ninja” was 40 kilobytes,sports,309,192,keepamovin,2026-04-12 23:13:04
+47729727,"Researchers used AI to analyze 400k Reddit posts, revealing GLP-1 side effects",science,25,2,giuliomagnifico,2026-04-12 23:13:12
+47731064,Valve Developer Improves the Linux Gaming Experience for Limited VRAM Hardware,worldnews,12,0,bpierre,2026-04-12 23:13:15
+47664186,"Battle for Wesnoth: open-source, turn-based strategy game",sports,543,163,akyuu,2026-04-12 23:13:16
+47650502,Computational Physics (2nd Edition) (2025),science,184,23,teleforce,2026-04-12 23:13:26
+47651764,How Close Is Too Close? Applying Fluid Dynamics Research Methods to PC Cooling,science,29,7,LabsLucas,2026-04-12 23:14:05
+47662945,Show HN: GovAuctions lets you browse government auctions at once,worldnews,319,90,player_piano,2026-04-12 23:14:19
+47711623,Mexico's President Sheinbaum Decrees Universal Healthcare for 120M,worldnews,61,31,testing22321,2026-04-12 23:14:21
+47725942,Warez Scene,worldnews,24,7,maltalex,2026-04-12 23:14:43
+47723539,Molotov cocktail attack at OpenAI CEO Sam Altman's home,worldnews,18,1,helloplanets,2026-04-12 23:14:51
+47717565,"Show HN: Steadcast – Free Mac podcast player for learning, not background noise",sports,7,1,steadcast,2026-04-12 23:14:52
+47723499,Beyond Copy-and-Paste: How Game Studios Are Reorganizing Around AI (Research),sports,5,0,pella,2026-04-12 23:15:04
+47665207,SOM: A minimal Smalltalk for teaching of and research on Virtual Machines,science,56,0,tosh,2026-04-12 23:15:38
